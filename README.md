@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-vanny33-181717?style=for-the-badge&logo=github)](https://github.com/vanny33)
 [![Alt Account](https://img.shields.io/badge/Also_on-@vanny1232-0ea5e9?style=for-the-badge&logo=github)](https://github.com/vanny1232)
-[![Telegram](https://img.shields.io/badge/Telegram-@vannysan404-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vannysan404)
+[![Telegram](https://img.shields.io/badge/Telegram-@VannaVanny_MDC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/VannaVanny_MDC)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vanna_Vanny-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vanna-vanny-5b811829b)
 
 </div>
@@ -54,7 +54,7 @@
 
 ### 📫 Get in Touch
 - 📧 Email: [vannavanny764@mail.com](mailto:vannavanny764@mail.com)
-- 💬 Telegram: [@vannysan404](https://t.me/vannysan404)
+- 💬 Telegram: [@VannaVanny_MDC](https://t.me/VannaVanny_MDC)
 - 🔗 LinkedIn: [Vanna Vanny](https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vanna-vanny-5b811829b)
 
 <div align="center">
